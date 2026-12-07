@@ -1,0 +1,12 @@
+# Task 1: Requirements
+pandas 
+tabulate 
+kagglehub
+
+# Task 3: Additional Requirements
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+umap-learn
